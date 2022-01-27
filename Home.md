@@ -1,7 +1,19 @@
 ## Other similar plugins
 - Reveal IDs
     - https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/
-- Codepress Admin Columns
-    - https://wordpress.org/plugins/codepress-admin-columns/
+- Show IDs by DraftPress (70k installs, upd. 4 months ago)
+    - https://wordpress.org/plugins/wpsite-show-ids/
+- Simply Show IDs (20k installs, upd. 4 months ago)
+    - https://wordpress.org/plugins/simply-show-ids/
 - WP Show IDs
     - https://wordpress.org/plugins/wp-show-ids/
+- Show Pages IDs
+    - https://wordpress.org/plugins/show-posts-and-pages-id/
+- Show IDs by Echo Plugins (1k installs, upd. 2 years ago)
+    - https://wordpress.org/plugins/echo-show-ids/
+
+### Misc plugins
+- Codepress Admin Columns
+    - https://wordpress.org/plugins/codepress-admin-columns/
+- ShowID for Post/Page/Category/Tag/Comment
+    https://wordpress.org/plugins/showid-for-postpagecategorytagcomment/
