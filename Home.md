@@ -19,4 +19,4 @@
 - Codepress Admin Columns
     - https://wordpress.org/plugins/codepress-admin-columns/
 - ShowID for Post/Page/Category/Tag/Comment
-    https://wordpress.org/plugins/showid-for-postpagecategorytagcomment/
+    - https://wordpress.org/plugins/showid-for-postpagecategorytagcomment/
