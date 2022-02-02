@@ -21,6 +21,8 @@
 
 ### Misc plugins
 - Codepress Admin Columns
+    - 100k installs, upd. 1 month ago
     - https://wordpress.org/plugins/codepress-admin-columns/
 - ShowID for Post/Page/Category/Tag/Comment
+    - 10k installs, upd. 3 years ago
     - https://wordpress.org/plugins/showid-for-postpagecategorytagcomment/
