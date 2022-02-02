@@ -21,6 +21,9 @@
     - 1k installs, upd. 2 years ago
     - https://wordpress.org/plugins/echo-show-ids/
 - https://github.com/artikus11/art-show-id
+- Show User ID
+    - 0.8k installs, upd. 7 months ago
+    - https://wordpress.org/plugins/show-user-id/
 
 ### Misc plugins
 - Codepress Admin Columns
