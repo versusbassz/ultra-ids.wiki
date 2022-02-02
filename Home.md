@@ -14,6 +14,7 @@
 - Show IDs by Echo Plugins
     - 1k installs, upd. 2 years ago
     - https://wordpress.org/plugins/echo-show-ids/
+- https://github.com/artikus11/art-show-id
 
 ### Misc plugins
 - Codepress Admin Columns
