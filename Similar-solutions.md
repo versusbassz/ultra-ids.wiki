@@ -6,10 +6,13 @@
     - 20k installs, upd. 4 months ago
     - https://wordpress.org/plugins/wpsite-show-ids/
 - Simply Show IDs
+    - 7k installs, upd. 12 years ago
     - https://wordpress.org/plugins/simply-show-ids/
 - WP Show IDs
+    - (closed since 2019), upd. 10 years ago
     - https://wordpress.org/plugins/wp-show-ids/
 - Show Pages IDs
+    - 6k installs, upd. 1 month ago
     - https://wordpress.org/plugins/show-posts-and-pages-id/
 - Show IDs by Echo Plugins
     - 1k installs, upd. 2 years ago
