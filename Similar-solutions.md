@@ -2,6 +2,9 @@
 - Reveal IDs
     - 70k installs, upd. 6 months ago
     - https://wordpress.org/plugins/reveal-ids-for-wp-admin-25/
+- Catch IDs
+    - 40k installs, upd. 5 months ago
+    - https://wordpress.org/plugins/catch-ids/
 - Show IDs by DraftPress
     - 20k installs, upd. 4 months ago
     - https://wordpress.org/plugins/wpsite-show-ids/
